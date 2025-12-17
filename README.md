@@ -8,4 +8,5 @@ HTML / CSS のコーディング練習として制作した
 - CSS3（レスポンシブ対応）
 
 ## 公開URL
+https://renfuchinoue.github.io/LP-sample/
 
